@@ -1,0 +1,2489 @@
+{
+ "slug": "fel-2026autumn-title-battle",
+ "hero": {
+  "eyebrow": "Deep Dive · FEL 2026 秋季赛 · Challenger League",
+  "title": "FEL 挑战者组：44 分领先，和最后四站的冠军、亚军、季军",
+  "lead": "10 站官方积分过后，MFGA 以 156 分领跑，WuHen 112 分；还剩 4 站、最多 88 分。冠军还没有数学锁定，亚军正在被身后的人追，季军则是今年最开放的一条线。"
+ },
+ "meta": {
+  "type": "deep-dive",
+  "date": "2026-11-22",
+  "tag": "FEL · 积分分析",
+  "readMin": 14,
+  "source": "FEL 官方《常规赛积分汇总11.18》· R1–R10 · 22/18/15/12/10/8/6/4/2/1 分制"
+ },
+ "sections": [
+  {
+   "id": "state",
+   "eyebrow": "01 · 积分态势",
+   "title": "MFGA 的 44 分优势，还没有变成定局",
+   "lead": "10 站官方积分过后，MFGA 以 156 分领跑，WuHen 112 分，Kagamine RIN 83 分，TK-Seb5 77 分。前四名之外，McQueen 和 RIC 的场均得分更高，但出场数不够，暂时只能搅动前三线。",
+   "blocks": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "榜首",
+       "rows": [
+        {
+         "k": "MFGA",
+         "v": "156 分"
+        },
+        {
+         "k": "领先 WuHen",
+         "v": "44 分"
+        },
+        {
+         "k": "出场",
+         "v": "10 / 10"
+        }
+       ],
+       "note": "10 站全部有分；2 个 22 分站、6 个 15+ 分站。"
+      },
+      {
+       "eyebrow": "剩余",
+       "rows": [
+        {
+         "k": "4 站",
+         "v": "88 分"
+        },
+        {
+         "k": "R11 奥地利",
+         "v": "官方待结算"
+        },
+        {
+         "k": "R12–R14",
+         "v": "巴西 / 卡塔尔 / 阿布扎比"
+        }
+       ],
+       "note": "剩余上限按每站 22 分计算，不含最快圈/杆位分。"
+      },
+      {
+       "eyebrow": "追赶者",
+       "rows": [
+        {
+         "k": "WuHen",
+         "v": "112 分"
+        },
+        {
+         "k": "Kagamine RIN",
+         "v": "83 分"
+        },
+        {
+         "k": "TK-Seb5",
+         "v": "77 分"
+        }
+       ],
+       "note": "WuHen 领先 Kagamine 29 分，但近 3 站只拿 2 分。"
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "kicker": "图 01",
+     "title": "当前积分 + 剩余四站理论上限",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "MFGA",
+        "WuHen",
+        "Kagamine RIN",
+        "TK-Seb5",
+        "McQueen",
+        "defect",
+        "RIC",
+        "TS",
+        "Map13ss",
+        "LeBron James"
+       ],
+       "datasets": [
+        {
+         "label": "当前积分",
+         "data": [
+          156,
+          112,
+          83,
+          77,
+          62,
+          59,
+          50,
+          43,
+          41,
+          35
+         ],
+         "backgroundColor": [
+          "rgba(63,224,208,.92)",
+          "rgba(255,124,192,.9)",
+          "rgba(255,169,94,.9)",
+          "rgba(120,150,185,.85)",
+          "rgba(255,214,102,.95)",
+          "rgba(177,140,255,.85)",
+          "rgba(130,220,255,.9)",
+          "rgba(160,178,198,.75)",
+          "rgba(190,210,230,.8)",
+          "rgba(150,170,190,.7)"
+         ],
+         "borderRadius": 3,
+         "stack": "p"
+        },
+        {
+         "label": "剩余四站最高 +88",
+         "data": [
+          88,
+          88,
+          88,
+          88,
+          88,
+          88,
+          88,
+          88,
+          88,
+          88
+         ],
+         "backgroundColor": "rgba(255,255,255,.13)",
+         "borderRadius": 3,
+         "stack": "p"
+        }
+       ]
+      },
+      "options": {
+       "indexAxis": "y",
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "color": "#dbe6f3",
+          "boxWidth": 10
+         }
+        },
+        "tooltip": {
+         "callbacks": {}
+        }
+       },
+       "scales": {
+        "x": {
+         "stacked": true,
+         "beginAtZero": true,
+         "max": 250,
+         "grid": {
+          "color": "rgba(255,255,255,.08)"
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        },
+        "y": {
+         "stacked": true,
+         "grid": {
+          "display": false
+         },
+         "ticks": {
+          "color": "#dbe6f3"
+         }
+        }
+       }
+      }
+     },
+     "height": 380,
+     "note": "浅色段是剩余 4 站的理论上限（4 × 22 = 88）。只有 WuHen、Kagamine RIN、TK-Seb5 的柱顶能摸到 MFGA 的 156 分以上；McQueen 最高 150、RIC 最高 138。"
+    },
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "排名",
+       "align": "left"
+      },
+      {
+       "label": "车手",
+       "align": "left"
+      },
+      {
+       "label": "总分",
+       "align": "right"
+      },
+      {
+       "label": "出场",
+       "align": "right"
+      },
+      {
+       "label": "近5站",
+       "align": "right"
+      },
+      {
+       "label": "近3站",
+       "align": "right"
+      },
+      {
+       "label": "均为最高",
+       "align": "right"
+      },
+      {
+       "label": "R1",
+       "align": "right"
+      },
+      {
+       "label": "R2",
+       "align": "right"
+      },
+      {
+       "label": "R3",
+       "align": "right"
+      },
+      {
+       "label": "R4",
+       "align": "right"
+      },
+      {
+       "label": "R5",
+       "align": "right"
+      },
+      {
+       "label": "R6",
+       "align": "right"
+      },
+      {
+       "label": "R7",
+       "align": "right"
+      },
+      {
+       "label": "R8",
+       "align": "right"
+      },
+      {
+       "label": "R9",
+       "align": "right"
+      },
+      {
+       "label": "R10",
+       "align": "right"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "1",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "156",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "79",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "42",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "244",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "2",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "112",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "24",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "200",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "3",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "83",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "52",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "27",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "4",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "77",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "47",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "33",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "165",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "62",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "62",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "44",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "150",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "6",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "59",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "46",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "147",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "7",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "50",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "32",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "32",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "138",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "8",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "TS",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "43",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "16",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "131",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "9",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "41",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "41",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "41",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "129",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "10",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "LeBron James",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "35",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "123",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "html": "表格按当前官方积分排序；R11 奥地利已跑完但官方结算未发布，本文不计入；R1–R10 中缺赛按 0 分处理。“均为最高”是当前积分 + 剩余 88 分的理论上限。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "eyebrow": "02 · 十站曲线",
+   "title": "MFGA 在 R7 反超，WuHen 的曲线从 R8 起停住",
+   "lead": "WuHen 在前三站一度领先，R6 结束时还握有 14 分优势；R7 MFGA 反超 4 分，R8 之后差距一路扩大到 44 分。不是某一站崩盘，而是 WuHen 连续三站没有把分数接上。",
+   "blocks": [
+    {
+     "type": "chart",
+     "kicker": "图 02",
+     "title": "R1–R10 累计积分",
+     "config": {
+      "type": "line",
+      "data": {
+       "labels": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+       ],
+       "datasets": [
+        {
+         "label": "MFGA",
+         "borderColor": "rgba(63,224,208,.92)",
+         "backgroundColor": "transparent",
+         "tension": 0.28,
+         "borderWidth": 2.2,
+         "pointRadius": 2.6,
+         "pointHoverRadius": 4,
+         "data": [
+          15,
+          25,
+          37,
+          59,
+          77,
+          92,
+          114,
+          126,
+          144,
+          156
+         ]
+        },
+        {
+         "label": "WuHen",
+         "borderColor": "rgba(255,124,192,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.28,
+         "borderWidth": 2.2,
+         "pointRadius": 2.6,
+         "pointHoverRadius": 4,
+         "data": [
+          18,
+          36,
+          58,
+          66,
+          88,
+          106,
+          110,
+          110,
+          112,
+          112
+         ]
+        },
+        {
+         "label": "Kagamine RIN",
+         "borderColor": "rgba(255,169,94,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.28,
+         "borderWidth": 2.2,
+         "pointRadius": 2.6,
+         "pointHoverRadius": 4,
+         "data": [
+          1,
+          1,
+          16,
+          31,
+          31,
+          41,
+          56,
+          58,
+          68,
+          83
+         ]
+        },
+        {
+         "label": "TK-Seb5",
+         "borderColor": "rgba(120,150,185,.85)",
+         "backgroundColor": "transparent",
+         "tension": 0.28,
+         "borderWidth": 2.2,
+         "pointRadius": 2.6,
+         "pointHoverRadius": 4,
+         "data": [
+          0,
+          12,
+          18,
+          18,
+          30,
+          38,
+          44,
+          62,
+          77,
+          77
+         ]
+        },
+        {
+         "label": "McQueen",
+         "borderColor": "rgba(255,214,102,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.28,
+         "borderWidth": 2.2,
+         "pointRadius": 2.6,
+         "pointHoverRadius": 4,
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          18,
+          40,
+          62
+         ]
+        },
+        {
+         "label": "RIC",
+         "borderColor": "rgba(130,220,255,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.28,
+         "borderWidth": 2.2,
+         "pointRadius": 2.6,
+         "pointHoverRadius": 4,
+         "data": [
+          0,
+          0,
+          18,
+          18,
+          18,
+          18,
+          18,
+          40,
+          40,
+          50
+         ]
+        }
+       ]
+      },
+      "options": {
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "interaction": {
+        "mode": "index",
+        "intersect": false
+       },
+       "plugins": {
+        "legend": {
+         "labels": {
+          "color": "#dbe6f3",
+          "boxWidth": 10
+         }
+        }
+       },
+       "scales": {
+        "x": {
+         "grid": {
+          "color": "rgba(255,255,255,.06)"
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        },
+        "y": {
+         "beginAtZero": true,
+         "grid": {
+          "color": "rgba(255,255,255,.08)"
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        }
+       }
+      }
+     },
+     "height": 360,
+     "note": "每站赛后累计。WuHen 在 R8 未出赛，累计线走平；R9 2 分、R10 0 分。MFGA 在 R7 完成反超后继续拉开。"
+    },
+    {
+     "type": "callout",
+     "html": "<b>拐点在 R7–R10：</b>R7 结束时 MFGA 114、WuHen 110；R8 之后 126–110，R9 144–112，R10 156–112。四站里 WuHen 只拿 2 分，MFGA 拿 42 分。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "recent",
+   "eyebrow": "03 · 近五站",
+   "title": "近五站：MFGA 79 分，McQueen 62 分，WuHen 24 分",
+   "lead": "最近五站（R6–R10）的拿分直接反映了状态：MFGA 79、McQueen 62、Kagamine 52、TK-Seb5 47、defect 46、WuHen 24。McQueen 在五站里四站出赛、三站得分，仍拿到第二高的近五站分数。",
+   "blocks": [
+    {
+     "type": "chart",
+     "kicker": "图 03",
+     "title": "R6–R10 每站得分",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "R6 意大利",
+        "R7 比利时",
+        "R8 墨西哥",
+        "R9 马德里",
+        "R10 英国"
+       ],
+       "datasets": [
+        {
+         "label": "MFGA",
+         "data": [
+          15,
+          22,
+          12,
+          18,
+          12
+         ],
+         "backgroundColor": "rgba(63,224,208,.92)",
+         "borderRadius": 3,
+         "barPercentage": 0.82,
+         "categoryPercentage": 0.76
+        },
+        {
+         "label": "WuHen",
+         "data": [
+          18,
+          4,
+          0,
+          2,
+          0
+         ],
+         "backgroundColor": "rgba(255,124,192,.9)",
+         "borderRadius": 3,
+         "barPercentage": 0.82,
+         "categoryPercentage": 0.76
+        },
+        {
+         "label": "Kagamine RIN",
+         "data": [
+          10,
+          15,
+          2,
+          10,
+          15
+         ],
+         "backgroundColor": "rgba(255,169,94,.9)",
+         "borderRadius": 3,
+         "barPercentage": 0.82,
+         "categoryPercentage": 0.76
+        },
+        {
+         "label": "TK-Seb5",
+         "data": [
+          8,
+          6,
+          18,
+          15,
+          0
+         ],
+         "backgroundColor": "rgba(120,150,185,.85)",
+         "borderRadius": 3,
+         "barPercentage": 0.82,
+         "categoryPercentage": 0.76
+        },
+        {
+         "label": "McQueen",
+         "data": [
+          0,
+          18,
+          0,
+          22,
+          22
+         ],
+         "backgroundColor": "rgba(255,214,102,.95)",
+         "borderRadius": 3,
+         "barPercentage": 0.82,
+         "categoryPercentage": 0.76
+        },
+        {
+         "label": "RIC",
+         "data": [
+          0,
+          0,
+          22,
+          0,
+          10
+         ],
+         "backgroundColor": "rgba(130,220,255,.9)",
+         "borderRadius": 3,
+         "barPercentage": 0.82,
+         "categoryPercentage": 0.76
+        }
+       ]
+      },
+      "options": {
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "color": "#dbe6f3",
+          "boxWidth": 10
+         }
+        }
+       },
+       "scales": {
+        "x": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        },
+        "y": {
+         "beginAtZero": true,
+         "suggestedMax": 24,
+         "grid": {
+          "color": "rgba(255,255,255,.08)"
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        }
+       }
+      }
+     },
+     "height": 360,
+     "note": "未出赛/未得分记 0。McQueen 在 R8 未出赛；WuHen 在 R8 未出赛，R9 2 分、R10 0 分。"
+    },
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "车手",
+       "align": "left"
+      },
+      {
+       "label": "总分",
+       "align": "right"
+      },
+      {
+       "label": "出场",
+       "align": "right"
+      },
+      {
+       "label": "近5站",
+       "align": "right"
+      },
+      {
+       "label": "近3站",
+       "align": "right"
+      },
+      {
+       "label": "近3站场均",
+       "align": "right"
+      },
+      {
+       "label": "每场得分",
+       "align": "right"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "156",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "79",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "42",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15.6",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "112",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "24",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12.4",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "83",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "52",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "27",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9.0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10.4",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "77",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "47",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "33",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11.0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.7",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "62",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "62",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "44",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15.5",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "50",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "32",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "32",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "16.7",
+        "align": "right",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "html": "“近3站场均”按 R8–R10 三站均摊，缺赛记 0；“每场得分”= 总分 / 出场数，只用于比较效率，不替代总积分。",
+     "tone": "dim"
+    },
+    {
+     "type": "callout",
+     "html": "<b>状态分叉：</b>MFGA 近五站 79 分，是同期唯一稳定在 15 分级别的车手；WuHen 近五站 24 分，近三站只有 2 分。总积分的 44 分差距，有一半来自这段状态差。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "shift",
+   "eyebrow": "04 · 状态拐点",
+   "title": "把前七站和最近三站拆开，谁在加速、谁在掉队",
+   "lead": "用“每站平均得分”避开出场数差异：MFGA 从 16.3 分/站略降到 14.0，WuHen 从 15.7 掉到 0.7；McQueen 从 0 直接拉到 14.7，RIC 最近三站也拿到 10.7 分/站。",
+   "blocks": [
+    {
+     "type": "chart",
+     "kicker": "图 04",
+     "title": "R1–R7 与 R8–R10 的每站均分",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "MFGA",
+        "WuHen",
+        "Kagamine RIN",
+        "TK-Seb5",
+        "McQueen",
+        "RIC"
+       ],
+       "datasets": [
+        {
+         "label": "R1–R7 每站均分",
+         "data": [
+          16.3,
+          15.7,
+          8.0,
+          6.3,
+          2.6,
+          2.6
+         ],
+         "backgroundColor": "rgba(120,150,185,.7)",
+         "borderRadius": 3,
+         "barPercentage": 0.8
+        },
+        {
+         "label": "R8–R10 每站均分",
+         "data": [
+          14.0,
+          0.7,
+          9.0,
+          11.0,
+          14.7,
+          10.7
+         ],
+         "backgroundColor": "rgba(63,224,208,.88)",
+         "borderRadius": 3,
+         "barPercentage": 0.8
+        }
+       ]
+      },
+      "options": {
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "color": "#dbe6f3",
+          "boxWidth": 10
+         }
+        }
+       },
+       "scales": {
+        "x": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        },
+        "y": {
+         "beginAtZero": true,
+         "suggestedMax": 20,
+         "grid": {
+          "color": "rgba(255,255,255,.08)"
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "按赛历均摊，缺赛记 0。McQueen 前七站没有出场，所以前段为 0，不是状态下滑。"
+    },
+    {
+     "type": "callout",
+     "html": "<b>两个“少跑但高效”的变量：</b>McQueen 4 站 62 分，场均 15.5；RIC 3 站 50 分，场均 16.7。两人都无法争冠，但都会影响季军线：McQueen 只差 Kagamine 21 分，RIC 差 33 分。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "eyebrow": "05 · 冠军数学",
+   "title": "MFGA 再拿 45 分就锁定冠军；其他人需要近乎完美的四站",
+   "lead": "剩余 4 站、最多 88 分。MFGA 的 44 分优势意味着 WuHen 必须净追 45 分才能在总分上反超；Kagamine 需要净追 74 分，TK-Seb5 需要 80 分。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "车手",
+       "align": "left"
+      },
+      {
+       "label": "当前",
+       "align": "right"
+      },
+      {
+       "label": "剩余上限",
+       "align": "right"
+      },
+      {
+       "label": "理论最高",
+       "align": "right"
+      },
+      {
+       "label": "对 MFGA",
+       "align": "right"
+      },
+      {
+       "label": "条件",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "156",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "244",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "—",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "再拿 45 分即锁定",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "112",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "200",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "-44",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "需净追 45 分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "83",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "-73",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "需净追 74 分，容错 14",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "77",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "165",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "-79",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "需净追 80 分，容错 8",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "62",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "150",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "-94",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "数学上无缘冠军",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "50",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "138",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "-106",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "数学上无缘冠军",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "<b>数学上还能夺冠的只有 4 人：</b>MFGA、WuHen、Kagamine RIN、TK-Seb5。McQueen 的理论最高是 150 分，RIC 是 138 分，都低于 MFGA 现在的 156 分，已经不可能拿总冠军。",
+     "tone": "info"
+    },
+    {
+     "type": "chart",
+     "kicker": "图 05",
+     "title": "每场得分效率（总分 / 出场数）",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "RIC",
+        "MFGA",
+        "McQueen",
+        "WuHen",
+        "Kagamine RIN",
+        "Map13ss",
+        "TK-Seb5",
+        "defect",
+        "TS",
+        "LeBron James"
+       ],
+       "datasets": [
+        {
+         "label": "每场得分",
+         "data": [
+          16.7,
+          15.6,
+          15.5,
+          12.4,
+          10.4,
+          10.2,
+          7.7,
+          6.6,
+          5.4,
+          5.0
+         ],
+         "backgroundColor": [
+          "rgba(130,220,255,.9)",
+          "rgba(63,224,208,.92)",
+          "rgba(255,214,102,.95)",
+          "rgba(255,124,192,.9)",
+          "rgba(255,169,94,.9)",
+          "rgba(190,210,230,.8)",
+          "rgba(120,150,185,.85)",
+          "rgba(177,140,255,.85)",
+          "rgba(160,178,198,.75)",
+          "rgba(150,170,190,.7)"
+         ],
+         "borderRadius": 3,
+         "barPercentage": 0.8
+        }
+       ]
+      },
+      "options": {
+       "indexAxis": "y",
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "display": false
+        }
+       },
+       "scales": {
+        "x": {
+         "beginAtZero": true,
+         "suggestedMax": 20,
+         "grid": {
+          "color": "rgba(255,255,255,.08)"
+         },
+         "ticks": {
+          "color": "#9fb0c9"
+         }
+        },
+        "y": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {
+          "color": "#dbe6f3"
+         }
+        }
+       }
+      }
+     },
+     "height": 360,
+     "note": "每场得分高不代表总积分高：McQueen 和 RIC 的效率排在最前，但分别只跑了 4 站和 3 站；MFGA 的 10 站全勤才是 156 分的基础。"
+    },
+    {
+     "type": "note",
+     "html": "“再拿 45 分锁定”按最保守的对手上限计算：MFGA 156 + 45 = 201，WuHen 最高 112 + 88 = 200。若只拿 44 分，总分 200，需要看官方 tiebreak。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "top3",
+   "eyebrow": "06 · 总冠军、总亚军、总季军",
+   "title": "冠军最稳，亚军最危险，季军最开放",
+   "lead": "把当前积分、近三站状态和剩余赛程放在一起看：冠军仍是 MFGA 的主动权；亚军 WuHen 还在前面，但已经不能再空站；季军 Kagamine、TK-Seb5、McQueen 三人都还有真实机会。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "位置",
+       "align": "left"
+      },
+      {
+       "label": "当前领跑",
+       "align": "left"
+      },
+      {
+       "label": "分数",
+       "align": "right"
+      },
+      {
+       "label": "身后最近",
+       "align": "left"
+      },
+      {
+       "label": "判断",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "总冠军",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "156",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "WuHen -44",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "最大热门；再拿 45 分锁定",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "总亚军",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "112",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "Kagamine -29",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "仍占先，但近 3 站仅 2 分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "总季军",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "83",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "TK-Seb5 -6",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "最开放；McQueen 近期上限最高",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "总冠军",
+       "rows": [
+        {
+         "k": "MFGA",
+         "v": "156 分"
+        },
+        {
+         "k": "领先",
+         "v": "44 分"
+        },
+        {
+         "k": "锁定线",
+         "v": "再拿 45 分"
+        }
+       ],
+       "note": "10 站全部有分，2 个 22 分站；没有 0 分站，稳定性是最大资产。"
+      },
+      {
+       "eyebrow": "总亚军",
+       "rows": [
+        {
+         "k": "WuHen",
+         "v": "112 分"
+        },
+        {
+         "k": "领先 Kagamine",
+         "v": "29 分"
+        },
+        {
+         "k": "近三站",
+         "v": "2 分"
+        }
+       ],
+       "note": "仍占先，但状态是前六里最差；若继续空站，Kagamine/TK 会先追上来。"
+      },
+      {
+       "eyebrow": "总季军",
+       "rows": [
+        {
+         "k": "Kagamine RIN",
+         "v": "83 分"
+        },
+        {
+         "k": "领先 TK",
+         "v": "6 分"
+        },
+        {
+         "k": "领先 McQueen",
+         "v": "21 分"
+        }
+       ],
+       "note": "4 个 15+ 分站、无胜场；TK 稳定度差，McQueen 上限高但只剩 4 站。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "<b>一句话判断：</b>如果只按当前积分和剩余四站，冠军 <b>MFGA</b>、亚军 <b>WuHen</b>、季军 <b>Kagamine RIN</b> 是最可能的排序。但亚军/季军都没有安全边际：WuHen 的近三站只有 2 分，Kagamine 只领先 TK 6 分、领先 McQueen 21 分。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "这不是概率模型，只是把“当前积分 + 近三站状态”放在同一张桌上做情景判断；剩余四站每站 22 分，一次 DNF 或一次判罚就足以改写二三名。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "schedule",
+   "eyebrow": "07 · 赛程与口径",
+   "title": "最后四站，和这份分析没有算进去的 R11",
+   "lead": "R11 奥地利已在 11 月 22 日跑完，但 FEL 官方《常规赛分站结算(R11 奥地利)》尚未发布，站内暂按分析页处理、不计分。本文的积分和剩余分数都截止 R10；官方结算更新后，R11–R14 的积分会重新计算。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "轮次",
+       "align": "left"
+      },
+      {
+       "label": "赛道",
+       "align": "left"
+      },
+      {
+       "label": "日期",
+       "align": "left"
+      },
+      {
+       "label": "状态",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "R11",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "奥地利",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2026-11-22",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "已跑完，官方结算未发布，本文不计分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "R12",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "巴西",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2026-11-29",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "未跑",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "R13",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "卡塔尔",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2026-12-13",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "未跑",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "R14",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "阿布扎比",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2026-12-20",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "未跑",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "html": "数据源：FEL 官方《常规赛积分汇总11.18》· R1–R10；积分表 22/18/15/12/10/8/6/4/2/1，无最快圈/杆位分，DNF 0 分。剩余四站按 4 × 22 = 88 分上限计算；缺赛记 0 分；“22 分站”按积分表折算为胜场。",
+     "tone": "dim"
+    }
+   ]
+  }
+ ]
+}
