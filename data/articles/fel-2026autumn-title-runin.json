@@ -9,7 +9,7 @@
   "type": "deep-dive",
   "date": "2026-11-29",
   "tag": "FEL · 冠军推演",
-  "readMin": 11,
+  "readMin": 14,
   "source": "FEL 官方《常规赛积分汇总11.24》· R1–R11 官方 + R12 巴西暂定 · 22/18/15/12/10/8/6/4/2/1 分制"
  },
  "sections": [
@@ -803,8 +803,523 @@
    ]
   },
   {
+   "id": "others",
+   "eyebrow": "04 · 积分榜其他位置",
+   "title": "第 4 名之后：谁还能往上，谁只是在守位置",
+   "lead": "冠军只剩三个人，但 P4 之后并不是死水：TK、Map13ss、defect、McQueen、RIC 之间的分差都不大，最后两站最多 44 分，名次还会翻。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "排名",
+       "align": "right"
+      },
+      {
+       "label": "车手"
+      },
+      {
+       "label": "积分",
+       "align": "right"
+      },
+      {
+       "label": "出场",
+       "align": "right"
+      },
+      {
+       "label": "场均",
+       "align": "right"
+      },
+      {
+       "label": "近 4 站",
+       "align": "right"
+      },
+      {
+       "label": "两站上限",
+       "align": "right"
+      },
+      {
+       "label": "P4 形势",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "89",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8.9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "27",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "133",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "守位；仍可争 P2/P3",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "81",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "16.2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "66",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "125",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差8；P4 直接对手",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "76",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "25",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "120",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差13；P4 直接对手",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "70",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "52",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "114",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差19；需连续大分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "60",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15.0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "20",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "104",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差29；需连续大分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "TS",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "47",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5.2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "91",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差42；需连续大分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "Aughhhst1N",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "38",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "82",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差51；P4 已无缘",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "11",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "Altolia",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "37",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "26",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "81",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差52；P4 已无缘",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "LeBron James",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "36",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "80",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "差53；P4 已无缘",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ],
+     "note": "场均 = 总积分 / 出场数；近 4 站 = R9–R12；两站上限 = 当前积分 + 44。FEL 没有车队积分榜，以下只看车手。"
+    },
+    {
+     "type": "chart",
+     "kicker": "图 04",
+     "title": "第 4–12 名：场均得分与出场数",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "TK-Seb5",
+        "Map13ss",
+        "defect",
+        "McQueen",
+        "RIC",
+        "TS",
+        "Aughhhst1N",
+        "Altolia",
+        "LeBron James"
+       ],
+       "datasets": [
+        {
+         "label": "场均得分",
+         "data": [
+          8.9,
+          16.2,
+          7.6,
+          14.0,
+          15.0,
+          5.2,
+          6.3,
+          7.4,
+          4.5
+         ],
+         "backgroundColor": [
+          "rgba(120,150,185,.85)",
+          "rgba(190,210,230,.8)",
+          "rgba(177,140,255,.85)",
+          "rgba(255,214,102,.95)",
+          "rgba(130,220,255,.9)",
+          "rgba(120,150,185,.75)",
+          "rgba(160,178,198,.75)",
+          "rgba(120,150,185,.65)",
+          "rgba(120,150,185,.55)"
+         ],
+         "borderRadius": 3
+        }
+       ]
+      },
+      "options": {
+       "indexAxis": "y",
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "boxWidth": 10
+         }
+        },
+        "tooltip": {
+         "callbacks": {}
+        }
+       },
+       "scales": {
+        "x": {
+         "beginAtZero": true,
+         "max": 18,
+         "grid": {},
+         "ticks": {}
+        },
+        "y": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "Map13ss、McQueen、RIC 的场均更高，但出场数少；TK、defect、TS 的样本更长。"
+    },
+    {
+     "type": "callout",
+     "html": "第 4 名 TK 89 分只领先 Map13ss 8 分；Map13ss 近四站拿了 66 分，是积分榜中段状态最好的车手。P4 到 P9 都还有数学机会摸到第 4，P10 以下（Aughhhst1N 38 分，最高 82）已经追不上 TK 的 89 分。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "再往上看：TK 的两站上限 133 分，仍高于 WuHen 的 127 和 Kagamine 的 123，所以 P2、P3 也还没有完全锁死；Map13ss 的上限 125 只能威胁季军。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
    "id": "r13",
-   "eyebrow": "04 · R13 卡塔尔",
+   "eyebrow": "05 · R13 卡塔尔",
    "title": "卡塔尔：MFGA 赢下，且 WuHen 不高于第 6",
    "lead": "R13 后只剩 R14 一站（22 分）。MFGA 若在卡塔尔拿到 22 分，而 WuHen 拿 8 分或更少，领先会超过 44 分，冠军在卡塔尔就结束。",
    "blocks": [
@@ -909,7 +1424,7 @@
   },
   {
    "id": "r14",
-   "eyebrow": "05 · 最后两站剧本",
+   "eyebrow": "06 · 最后两站剧本",
    "title": "三种结局：稳冠、被拖入决赛、三人混战",
    "lead": "最后两站的所有可能性可以压成三档，分界线仍然是 MFGA 能否拿到 14 分。",
    "blocks": [
@@ -1057,7 +1572,7 @@
   },
   {
    "id": "verdict",
-   "eyebrow": "06 · 判断",
+   "eyebrow": "07 · 判断",
    "title": "冠军仍看 MFGA，亚军和季军都还没写完",
    "lead": "按当前暂定积分和剩余赛程，MFGA 仍是最大热门；WuHen 的亚军位置最危险，Kagamine 已经把差距追到 4 分。",
    "blocks": [
@@ -1099,7 +1614,7 @@
          "v": "R12 0 分"
         }
        ],
-       "note": "R12 从 P3 掉到 P15；Kagamine 只差 4 分，亚军已经进入直接对话。"
+       "note": "R12 从 P3 掉到 P15；Kagamine 只差 4 分，TK 最高 133 也仍能摸到 P2。"
       },
       {
        "eyebrow": "总季军",
@@ -1117,7 +1632,7 @@
          "v": "42 分"
         }
        ],
-       "note": "Kagamine 近两站 40 分；TK 和 Map13ss 仍要等前面两人出问题。"
+       "note": "Kagamine 近两站 40 分；但 TK 最高 133、Map13ss 最高 125，季军也还没有完全锁死。"
       }
      ]
     },
