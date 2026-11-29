@@ -3,21 +3,21 @@
  "hero": {
   "eyebrow": "Deep Dive · FEL 2026 秋季赛 · Challenger League",
   "title": "FEL 挑战者组：29 分领先，和最后三站的冠军、亚军、季军",
-  "lead": "11 站过后（R11 奥地利按 PnG 顺序暂算），MFGA 以 156 分领跑，WuHen 127 分；还剩 3 站、最多 66 分。冠军还没有数学锁定，亚军正在被身后的人追，季军则是今年最开放的一条线。"
+  "lead": "11 站过后（R11 奥地利官方结算已计入），MFGA 以 156 分领跑，WuHen 127 分；还剩 3 站、最多 66 分。冠军还没有数学锁定，亚军正在被身后的人追，季军则是今年最开放的一条线。"
  },
  "meta": {
   "type": "deep-dive",
-  "date": "2026-11-23",
+  "date": "2026-11-29",
   "tag": "FEL · 积分分析",
   "readMin": 14,
-  "source": "FEL 官方《常规赛积分汇总11.20》· R1–R10 官方 + R11 奥地利暂定 · 22/18/15/12/10/8/6/4/2/1 分制"
+  "source": "FEL 官方《常规赛积分汇总11.24》· R1–R11 官方 · 22/18/15/12/10/8/6/4/2/1 分制"
  },
  "sections": [
   {
    "id": "state",
    "eyebrow": "01 · 积分态势",
    "title": "MFGA 的 29 分优势，还没有变成定局",
-   "lead": "11 站过后（R11 奥地利按 PnG 顺序暂算），MFGA 以 156 分领跑，WuHen 127 分，Kagamine RIN 101 分，TK-Seb5 77 分。R11 把差距从 44 分缩到 29 分，前四名之外 Map13ss 和 McQueen 也把季军线拉进了射程。",
+   "lead": "11 站过后（R11 奥地利官方结算已计入），MFGA 以 156 分领跑，WuHen 127 分，Kagamine RIN 101 分，TK-Seb5 77 分。R11 把差距从 44 分缩到 29 分，前四名之外 Map13ss 和 McQueen 也把季军线拉进了射程。",
    "blocks": [
     {
      "type": "cards",
@@ -50,7 +50,7 @@
         },
         {
          "k": "R11 奥地利",
-         "v": "已跑完，暂定计入"
+         "v": "已跑完，官方结算"
         },
         {
          "k": "R12–R14",
@@ -93,8 +93,8 @@
         "TK-Seb5",
         "Map13ss",
         "McQueen",
-        "RIC",
         "defect",
+        "RIC",
         "TS",
         "Aughhhst1N"
        ],
@@ -108,7 +108,7 @@
           77,
           63,
           62,
-          62,
+          61,
           60,
           43,
           38
@@ -120,8 +120,8 @@
           "rgba(120,150,185,.85)",
           "rgba(190,210,230,.8)",
           "rgba(255,214,102,.95)",
-          "rgba(130,220,255,.9)",
           "rgba(177,140,255,.85)",
+          "rgba(130,220,255,.9)",
           "rgba(160,178,198,.75)",
           "rgba(120,150,185,.75)"
          ],
@@ -142,7 +142,7 @@
           66,
           66
          ],
-         "backgroundColor": "rgba(255,255,255,.13)",
+         "backgroundColor": "rgba(125,145,170,.28)",
          "borderRadius": 3,
          "stack": "p"
         }
@@ -155,7 +155,6 @@
        "plugins": {
         "legend": {
          "labels": {
-          "color": "#dbe6f3",
           "boxWidth": 10
          }
         },
@@ -168,21 +167,15 @@
          "stacked": true,
          "beginAtZero": true,
          "max": 230,
-         "grid": {
-          "color": "rgba(255,255,255,.08)"
-         },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "grid": {},
+         "ticks": {}
         },
         "y": {
          "stacked": true,
          "grid": {
           "display": false
          },
-         "ticks": {
-          "color": "#dbe6f3"
-         }
+         "ticks": {}
         }
        }
       }
@@ -826,104 +819,12 @@
         "cls": ""
        },
        {
-        "html": "RIC",
-        "align": "left",
-        "cls": ""
-       },
-       {
-        "html": "62",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "4",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "44",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "22",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "128",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "18",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "22",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "0",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "10",
-        "align": "right",
-        "cls": ""
-       },
-       {
-        "html": "12",
-        "align": "right",
-        "cls": ""
-       }
-      ],
-      [
-       {
-        "html": "8",
-        "align": "left",
-        "cls": ""
-       },
-       {
         "html": "defect",
         "align": "left",
         "cls": ""
        },
        {
-        "html": "60",
+        "html": "61",
         "align": "right",
         "cls": ""
        },
@@ -933,17 +834,17 @@
         "cls": ""
        },
        {
-        "html": "25",
+        "html": "26",
         "align": "right",
         "cls": ""
        },
        {
-        "html": "9",
+        "html": "10",
         "align": "right",
         "cls": ""
        },
        {
-        "html": "126",
+        "html": "127",
         "align": "right",
         "cls": ""
        },
@@ -998,7 +899,99 @@
         "cls": ""
        },
        {
-        "html": "1",
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "8",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "60",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "42",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "20",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "126",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "10",
         "align": "right",
         "cls": ""
        }
@@ -1191,7 +1184,7 @@
     },
     {
      "type": "note",
-     "html": "表格按临时积分榜排序；R1–R10 为官方积分，R11 奥地利按 PnG 当前顺序暂算；缺赛按 0 分处理。“均为最高”是当前积分 + 剩余 66 分的理论上限。",
+     "html": "表格按官方积分榜排序；R1–R11 为官方积分；缺赛按 0 分处理。“均为最高”是当前积分 + 剩余 66 分的理论上限。",
      "tone": "dim"
     }
    ]
@@ -1200,7 +1193,7 @@
    "id": "trend",
    "eyebrow": "02 · 十一站曲线",
    "title": "MFGA 在 R7 反超，R11 又把差距缩到 29 分",
-   "lead": "WuHen 在前三站一度领先，R6 结束时还握有 14 分优势；R7 MFGA 反超 4 分，R10 后差距扩大到 44 分。R11 奥地利暂算后，WuHen 拿 15 分、MFGA 0 分，差距缩到 29 分。不是某一站崩盘，而是两段状态差。",
+   "lead": "WuHen 在前三站一度领先，R6 结束时还握有 14 分优势；R7 MFGA 反超 4 分，R10 后差距扩大到 44 分。R11 奥地利官方结算后，WuHen 拿 15 分、MFGA 0 分，差距缩到 29 分。不是某一站崩盘，而是两段状态差。",
    "blocks": [
     {
      "type": "chart",
@@ -1367,34 +1360,25 @@
        "plugins": {
         "legend": {
          "labels": {
-          "color": "#dbe6f3",
           "boxWidth": 10
          }
         }
        },
        "scales": {
         "x": {
-         "grid": {
-          "color": "rgba(255,255,255,.06)"
-         },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "grid": {},
+         "ticks": {}
         },
         "y": {
          "beginAtZero": true,
-         "grid": {
-          "color": "rgba(255,255,255,.08)"
-         },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "grid": {},
+         "ticks": {}
         }
        }
       }
      },
      "height": 360,
-     "note": "每站赛后累计。R11 为暂定；WuHen R8 未出赛，R9 2 分、R10 0 分、R11 15 分。MFGA R11 P12 0 分，差距从 44 分缩到 29 分。"
+     "note": "每站赛后累计。R11 为官方结算；WuHen R8 未出赛，R9 2 分、R10 0 分、R11 15 分。MFGA R11 P12 0 分，差距从 44 分缩到 29 分。"
     },
     {
      "type": "callout",
@@ -1407,7 +1391,7 @@
    "id": "recent",
    "eyebrow": "03 · 近五站",
    "title": "近五站：MFGA 64 分，Map13ss 63 分，WuHen 21 分",
-   "lead": "最近五站（R7–R11）的拿分：MFGA 64、Map13ss 63、McQueen 62、Kagamine 60、RIC 44、TK-Seb5 39、defect 25、WuHen 21。Map13ss 只跑 5 站，但 R11 的 22 分把他直接推上前五；WuHen 靠 R11 的 15 分止住连续空站。",
+   "lead": "最近五站（R7–R11）的拿分：MFGA 64、Map13ss 63、McQueen 62、Kagamine 60、RIC 42、TK-Seb5 39、defect 26、WuHen 21。Map13ss 只跑 5 站，但 R11 的 22 分把他直接推上前五；WuHen 靠 R11 的 15 分止住连续空站。",
    "blocks": [
     {
      "type": "chart",
@@ -1516,7 +1500,6 @@
        "plugins": {
         "legend": {
          "labels": {
-          "color": "#dbe6f3",
           "boxWidth": 10
          }
         }
@@ -1526,19 +1509,13 @@
          "grid": {
           "display": false
          },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "ticks": {}
         },
         "y": {
          "beginAtZero": true,
          "suggestedMax": 24,
-         "grid": {
-          "color": "rgba(255,255,255,.08)"
-         },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "grid": {},
+         "ticks": {}
         }
        }
       }
@@ -1805,7 +1782,7 @@
     },
     {
      "type": "note",
-     "html": "“近3站场均”按 R9–R11 三站均摊，缺赛记 0；“每场得分”= 总分 / 出场数（含 R11 暂定场次），只用于比较效率，不替代总积分。",
+     "html": "“近3站场均”按 R9–R11 三站均摊，缺赛记 0；“每场得分”= 总分 / 出场数（含 R11 官方场次），只用于比较效率，不替代总积分。",
      "tone": "dim"
     },
     {
@@ -1873,7 +1850,6 @@
        "plugins": {
         "legend": {
          "labels": {
-          "color": "#dbe6f3",
           "boxWidth": 10
          }
         }
@@ -1883,19 +1859,13 @@
          "grid": {
           "display": false
          },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "ticks": {}
         },
         "y": {
          "beginAtZero": true,
          "suggestedMax": 20,
-         "grid": {
-          "color": "rgba(255,255,255,.08)"
-         },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "grid": {},
+         "ticks": {}
         }
        }
       }
@@ -1905,7 +1875,7 @@
     },
     {
      "type": "callout",
-     "html": "<b>两个“少跑但高效”的变量：</b>Map13ss 5 站 63 分，场均 12.6；McQueen 5 站 62 分，场均 12.4；RIC 4 站 62 分，场均 15.5。三人都已无法争冠，但都会影响季军线：Map13ss 只差 Kagamine 38 分，McQueen/RIC 差 39 分。",
+     "html": "<b>几个“少跑但高效”的变量：</b>Map13ss 5 站 63 分，场均 12.6；McQueen 5 站 62 分，场均 12.4；defect 10 站 61 分；RIC 4 站 60 分，场均 15.0。四人都已无法争冠，但都会影响季军线：Map13ss 只差 Kagamine 38 分，McQueen 39 分，defect 40 分，RIC 41 分。",
      "tone": "info"
     }
    ]
@@ -2141,7 +2111,7 @@
     },
     {
      "type": "callout",
-     "html": "<b>数学上还能夺冠的只有 3 人：</b>MFGA、WuHen、Kagamine RIN。TK-Seb5 最高 143 分，Map13ss 最高 129 分，McQueen/RIC 最高 128 分，都低于 MFGA 现在的 156 分，已经不可能拿总冠军。",
+     "html": "<b>数学上还能夺冠的只有 3 人：</b>MFGA、WuHen、Kagamine RIN。TK-Seb5 最高 143 分，Map13ss 最高 129 分，McQueen 最高 128 分、RIC 最高 126 分，都低于 MFGA 现在的 156 分，已经不可能拿总冠军。",
      "tone": "info"
     },
     {
@@ -2167,7 +2137,7 @@
         {
          "label": "每场得分",
          "data": [
-          15.5,
+          15.0,
           14.2,
           12.7,
           12.6,
@@ -2175,7 +2145,7 @@
           11.2,
           7.7,
           6.3,
-          6.0,
+          6.1,
           4.8
          ],
          "backgroundColor": [
@@ -2208,20 +2178,14 @@
         "x": {
          "beginAtZero": true,
          "suggestedMax": 20,
-         "grid": {
-          "color": "rgba(255,255,255,.08)"
-         },
-         "ticks": {
-          "color": "#9fb0c9"
-         }
+         "grid": {},
+         "ticks": {}
         },
         "y": {
          "grid": {
           "display": false
          },
-         "ticks": {
-          "color": "#dbe6f3"
-         }
+         "ticks": {}
         }
        }
       }
@@ -2240,7 +2204,7 @@
    "id": "top3",
    "eyebrow": "06 · 总冠军、总亚军、总季军",
    "title": "冠军最稳，亚军最危险，季军最开放",
-   "lead": "把临时积分、近三站状态和剩余赛程放在一起看：冠军仍是 MFGA 的主动权；亚军 WuHen 还在前面，但只领先 Kagamine 26 分；季军 Kagamine、TK-Seb5、Map13ss、McQueen 四人都还有真实机会。",
+   "lead": "把官方积分、近三站状态和剩余赛程放在一起看：冠军仍是 MFGA 的主动权；亚军 WuHen 还在前面，但只领先 Kagamine 26 分；季军 Kagamine、TK-Seb5、Map13ss、McQueen、defect 五人都还有真实机会。",
    "blocks": [
     {
      "type": "table",
@@ -2412,12 +2376,12 @@
     },
     {
      "type": "callout",
-     "html": "<b>一句话判断：</b>如果只按临时积分和剩余三站，冠军 <b>MFGA</b>、亚军 <b>WuHen</b>、季军 <b>Kagamine RIN</b> 仍是最可能的排序。但亚军/季军都没有安全边际：WuHen 只领先 Kagamine 26 分，Kagamine 只领先 TK 24 分、Map13ss 38 分。",
+     "html": "<b>一句话判断：</b>如果只按官方积分和剩余三站，冠军 <b>MFGA</b>、亚军 <b>WuHen</b>、季军 <b>Kagamine RIN</b> 仍是最可能的排序。但亚军/季军都没有安全边际：WuHen 只领先 Kagamine 26 分，Kagamine 只领先 TK 24 分、Map13ss 38 分。",
      "tone": "info"
     },
     {
      "type": "note",
-     "html": "这不是概率模型，只是把“临时积分 + 近三站状态”放在同一张桌上做情景判断；剩余三站每站 22 分，一次 DNF 或一次判罚就足以改写二三名。",
+     "html": "这不是概率模型，只是把“官方积分 + 近三站状态”放在同一张桌上做情景判断；剩余三站每站 22 分，一次 DNF 或一次判罚就足以改写二三名。",
      "tone": "dim"
     }
    ]
@@ -2426,7 +2390,7 @@
    "id": "schedule",
    "eyebrow": "07 · 赛程与口径",
    "title": "最后三站，和这份分析怎么处理 R11",
-   "lead": "R11 奥地利已在 11 月 22 日跑完，但 FEL 官方《常规赛分站结算(R11 奥地利)》尚未发布。本站按 PnG 当前完赛顺序暂算积分，并已并入临时积分榜；R12–R14 尚未跑。官方结算发布后，R11 的名次、罚时与积分都可能重排，本文和积分榜都要重做。",
+   "lead": "R11 奥地利已在 11 月 22 日跑完，FEL 官方《常规赛分站结算(R11 奥地利)》已发布。本站按官方最终名次（含罚时）与积分更新；R12–R14 尚未跑。",
    "blocks": [
     {
      "type": "table",
@@ -2541,7 +2505,7 @@
     },
     {
      "type": "note",
-     "html": "数据源：FEL 官方《常规赛积分汇总11.20》· R1–R10 官方 + R11 奥地利暂定；积分表 22/18/15/12/10/8/6/4/2/1，无最快圈/杆位分，DNF 0 分。剩余三站按 3 × 22 = 66 分上限计算；缺赛记 0 分；“22 分站”按积分表折算为胜场。",
+     "html": "数据源：FEL 官方《常规赛积分汇总11.24》· R1–R11 官方；积分表 22/18/15/12/10/8/6/4/2/1，无最快圈/杆位分，DNF 0 分。剩余三站按 3 × 22 = 66 分上限计算；缺赛记 0 分；“22 分站”按积分表折算为胜场。",
      "tone": "dim"
     }
    ]
