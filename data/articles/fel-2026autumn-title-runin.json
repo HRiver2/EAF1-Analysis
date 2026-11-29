@@ -1,0 +1,1137 @@
+{
+ "slug": "fel-2026autumn-title-runin",
+ "hero": {
+  "eyebrow": "Deep Dive · FEL 2026 秋季赛 · Challenger League",
+  "title": "FEL 挑战者组：31 分领先，最后两站只剩三种剧本",
+  "lead": "R12 巴西按 PnG 当前顺序暂算后，MFGA 以 158 分领跑，WuHen 127 分，Kagamine RIN 123 分；还剩 R13 卡塔尔、R14 阿布扎比两站，最多 44 分。冠军还没有锁死，但数学上只剩三个人能争。"
+ },
+ "meta": {
+  "type": "deep-dive",
+  "date": "2026-11-29",
+  "tag": "FEL · 冠军推演",
+  "readMin": 11,
+  "source": "FEL 官方《常规赛积分汇总11.24》· R1–R11 官方 + R12 巴西暂定 · 22/18/15/12/10/8/6/4/2/1 分制"
+ },
+ "sections": [
+  {
+   "id": "state",
+   "eyebrow": "01 · 积分态势",
+   "title": "R12 之后，MFGA 的领先从 31 分开始算",
+   "lead": "R12 巴西暂算后，MFGA 158、WuHen 127、Kagamine 123。相比 R11 官方结算时，MFGA 只多 2 分，WuHen 0 分，Kagamine 多了 22 分；冠军差距从 29 分变成 31 分。",
+   "blocks": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "暂定榜首",
+       "rows": [
+        {
+         "k": "MFGA",
+         "v": "158 分"
+        },
+        {
+         "k": "领先 WuHen",
+         "v": "31 分"
+        },
+        {
+         "k": "已赛",
+         "v": "12 站"
+        }
+       ],
+       "note": "R12 P9 拿 2 分；R1–R11 官方 156 分。"
+      },
+      {
+       "eyebrow": "剩余",
+       "rows": [
+        {
+         "k": "2 站",
+         "v": "44 分"
+        },
+        {
+         "k": "R13",
+         "v": "卡塔尔"
+        },
+        {
+         "k": "R14",
+         "v": "阿布扎比"
+        }
+       ],
+       "note": "每站 22 分；剩余上限不含最快圈/杆位分。"
+      },
+      {
+       "eyebrow": "争冠三人",
+       "rows": [
+        {
+         "k": "MFGA",
+         "v": "158"
+        },
+        {
+         "k": "WuHen",
+         "v": "127"
+        },
+        {
+         "k": "Kagamine RIN",
+         "v": "123"
+        }
+       ],
+       "note": "TK 最高 133 分，已低于 MFGA 当前 158 分。"
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "kicker": "图 01",
+     "title": "当前积分 + 剩余两站理论上限",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "MFGA",
+        "WuHen",
+        "Kagamine RIN",
+        "TK-Seb5",
+        "Map13ss",
+        "defect",
+        "McQueen",
+        "RIC",
+        "TS",
+        "Aughhhst1N"
+       ],
+       "datasets": [
+        {
+         "label": "当前积分",
+         "data": [
+          158,
+          127,
+          123,
+          89,
+          81,
+          76,
+          70,
+          60,
+          47,
+          38
+         ],
+         "backgroundColor": [
+          "rgba(63,224,208,.92)",
+          "rgba(255,124,192,.9)",
+          "rgba(255,169,94,.9)",
+          "rgba(120,150,185,.85)",
+          "rgba(190,210,230,.8)",
+          "rgba(255,214,102,.95)",
+          "rgba(177,140,255,.85)",
+          "rgba(130,220,255,.9)",
+          "rgba(160,178,198,.75)",
+          "rgba(120,150,185,.75)"
+         ],
+         "borderRadius": 3,
+         "stack": "p"
+        },
+        {
+         "label": "剩余两站最高 +44",
+         "data": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+         ],
+         "backgroundColor": "rgba(125,145,170,.28)",
+         "borderRadius": 3,
+         "stack": "p"
+        }
+       ]
+      },
+      "options": {
+       "indexAxis": "y",
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "boxWidth": 10
+         }
+        },
+        "tooltip": {
+         "callbacks": {}
+        }
+       },
+       "scales": {
+        "x": {
+         "stacked": true,
+         "beginAtZero": true,
+         "max": 202,
+         "grid": {},
+         "ticks": {}
+        },
+        "y": {
+         "stacked": true,
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "浅色段是剩余两站理论最高（2 × 22 = 44）。只有 WuHen、Kagamine RIN 的柱顶能摸到 MFGA 的 158 分以上。"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "eyebrow": "02 · R12 巴西",
+   "title": "Kagamine 赢了，MFGA 只带回 2 分",
+   "lead": "R12 巴西按 PnG 当前完赛顺序暂归档：Kagamine RIN 从 P2 起跑夺冠，Map13ss 守住第二，defect 第三。WuHen 从 P3 发车只拿到 P15，0 分；MFGA P9，2 分。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "R12 名次",
+       "align": "left"
+      },
+      {
+       "label": "车手",
+       "align": "left"
+      },
+      {
+       "label": "车队",
+       "align": "left"
+      },
+      {
+       "label": "暂算积分",
+       "align": "right"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "1",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "22",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "2",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "18",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "3",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "4",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Altolia",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "6",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "7",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "SKYLINE",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "8",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "TS",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "9",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "10",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "LeBron James",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       }
+      ]
+     ],
+     "note": "R12 官方结算未发布；表中积分按 FEL 22-18-15-12-10-8-6-4-2-1 暂算，DNF 0。"
+    },
+    {
+     "type": "chart",
+     "kicker": "图 02",
+     "title": "R12 巴西本站得分（暂算）",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "Kagamine RIN",
+        "Map13ss",
+        "defect",
+        "TK-Seb5",
+        "Altolia",
+        "McQueen",
+        "SKYLINE",
+        "TS"
+       ],
+       "datasets": [
+        {
+         "label": "R12 暂算积分",
+         "data": [
+          22,
+          18,
+          15,
+          12,
+          10,
+          8,
+          6,
+          4
+         ],
+         "backgroundColor": [
+          "rgba(255,169,94,.9)",
+          "rgba(190,210,230,.8)",
+          "rgba(177,140,255,.85)",
+          "rgba(120,150,185,.85)",
+          "rgba(130,220,255,.9)",
+          "rgba(255,214,102,.95)",
+          "rgba(160,178,198,.75)",
+          "rgba(120,150,185,.75)"
+         ],
+         "borderRadius": 3
+        }
+       ]
+      },
+      "options": {
+       "indexAxis": "y",
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "boxWidth": 10
+         }
+        },
+        "tooltip": {
+         "callbacks": {}
+        }
+       },
+       "scales": {
+        "x": {
+         "beginAtZero": true,
+         "max": 24,
+         "grid": {},
+         "ticks": {}
+        },
+        "y": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "R12 官方结算未发布；这是按 FEL 22-18-15-12-10-8-6-4-2-1 的暂算本站得分，不是最终积分。"
+    },
+    {
+     "type": "callout",
+     "html": "R12 的积分变化把争冠线拉近了：Kagamine 本站 22 分，WuHen 0 分，两人差距从 10 分缩到 4 分；MFGA 的领先从 29 分变成 31 分，主要因为 Kagamine 在总积分上逼近第二，而不是 MFGA 继续扩大优势。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "eyebrow": "03 · 夺冠条件",
+   "title": "MFGA 再拿 14 分就锁定冠军",
+   "lead": "剩余两站最多 44 分。MFGA 现在领先 WuHen 31 分、Kagamine 35 分；再拿 14 分就能到 172 分，超过 WuHen 的理论最高 171 分。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "MFGA 后两站得分",
+       "align": "left"
+      },
+      {
+       "label": "最终 MFGA",
+       "align": "right"
+      },
+      {
+       "label": "WuHen 最高",
+       "align": "right"
+      },
+      {
+       "label": "Kagamine 最高",
+       "align": "right"
+      },
+      {
+       "label": "结论",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "≥ 14",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "≥ 172",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "167",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "直接冠军",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "13",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "167",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "WuHen 最高只能追平；看官方 tiebreak",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "10–12",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "168–170",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "167",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "只有 WuHen 能超过或逼平",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "9",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "167",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "167",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "WuHen 可超；Kagamine 最高追平",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "≤ 8",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "≤ 166",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "171",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "167",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "WuHen、Kagamine 都能超过",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "chart",
+     "kicker": "图 03",
+     "title": "MFGA 后两站得分与冠军线",
+     "config": {
+      "type": "line",
+      "data": {
+       "labels": [
+        "0",
+        "8",
+        "9",
+        "10",
+        "13",
+        "14",
+        "22",
+        "44"
+       ],
+       "datasets": [
+        {
+         "label": "MFGA 最终总分",
+         "data": [
+          158,
+          166,
+          167,
+          168,
+          171,
+          172,
+          180,
+          202
+         ],
+         "borderColor": "rgba(63,224,208,.95)",
+         "backgroundColor": "rgba(63,224,208,.2)",
+         "tension": 0.25,
+         "fill": false
+        },
+        {
+         "label": "WuHen 最高 171",
+         "data": [
+          171,
+          171,
+          171,
+          171,
+          171,
+          171,
+          171,
+          171
+         ],
+         "borderColor": "rgba(255,124,192,.8)",
+         "borderDash": [
+          5,
+          4
+         ],
+         "pointRadius": 0
+        },
+        {
+         "label": "Kagamine 最高 167",
+         "data": [
+          167,
+          167,
+          167,
+          167,
+          167,
+          167,
+          167,
+          167
+         ],
+         "borderColor": "rgba(255,169,94,.8)",
+         "borderDash": [
+          2,
+          3
+         ],
+         "pointRadius": 0
+        }
+       ]
+      },
+      "options": {
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "boxWidth": 10
+         }
+        },
+        "tooltip": {
+         "callbacks": {}
+        }
+       },
+       "scales": {
+        "x": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        },
+        "y": {
+         "beginAtZero": false,
+         "suggestedMin": 150,
+         "suggestedMax": 205,
+         "grid": {},
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "横轴是 MFGA 在最后两站合计拿到的分数；横线是两名追兵的理论最高总分。"
+    },
+    {
+     "type": "callout",
+     "html": "MFGA 拿满 44 分当然锁定；但更现实的是拿到 14 分，也就是两站里拿到一个 P6+P7 级别、或一个 P5+P6+零头的组合，就足以压过 WuHen 的理论上限。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "eyebrow": "04 · R13 卡塔尔",
+   "title": "卡塔尔：MFGA 赢下，且 WuHen 不高于第 6",
+   "lead": "R13 后只剩 R14 一站（22 分）。MFGA 若在卡塔尔拿到 22 分，而 WuHen 拿 8 分或更少，领先会超过 44 分，冠军在卡塔尔就结束。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "MFGA 在 R13 得分",
+       "align": "left"
+      },
+      {
+       "label": "WuHen R13 最多",
+       "align": "right"
+      },
+      {
+       "label": "结果",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "22",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "≤ 8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "提前加冕",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "18",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "≤ 4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "提前加冕",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "15",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "≤ 1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "提前加冕",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "≤ 12",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "—",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "无法在 R13 提前加冕",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "如果 MFGA 在卡塔尔只拿 10–12 分，或 WuHen 拿到前三，冠军就会拖到阿布扎比。最危险的剧本是 MFGA 在卡塔尔退赛、WuHen 夺冠：领先会瞬间缩到 9 分，最后一站变成直接对决。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "加冕条件按“领先超过 44 分”计算，不假设 tiebreak；若 MFGA 与 WuHen 同分，官方加冕规则另算。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "eyebrow": "05 · 最后两站剧本",
+   "title": "三种结局：稳冠、被拖入决赛、三人混战",
+   "lead": "最后两站的所有可能性可以压成三档，分界线仍然是 MFGA 能否拿到 14 分。",
+   "blocks": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "剧本 A · 稳冠",
+       "rows": [
+        {
+         "k": "MFGA 后两站",
+         "v": "≥ 14 分"
+        },
+        {
+         "k": "结果",
+         "v": "直接冠军"
+        }
+       ],
+       "note": "14 分就超过 WuHen 的理论最高；卡塔尔甚至可能提前结束。"
+      },
+      {
+       "eyebrow": "剧本 B · 拖入决赛",
+       "rows": [
+        {
+         "k": "MFGA 后两站",
+         "v": "10–13 分"
+        },
+        {
+         "k": "结果",
+         "v": "WuHen 必须接近满额"
+        }
+       ],
+       "note": "WuHen 两站最多 44 分；若 MFGA 12 分、WuHen 44 分，WuHen 171 比 MFGA 170 反超。"
+      },
+      {
+       "eyebrow": "剧本 C · 三人混战",
+       "rows": [
+        {
+         "k": "MFGA 后两站",
+         "v": "≤ 9 分"
+        },
+        {
+         "k": "结果",
+         "v": "Kagamine 也进争冠"
+        }
+       ],
+       "note": "Kagamine 最多 167 分；MFGA 9 分时正好 167，同分看 tiebreak。"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "如果最后两站",
+       "align": "left"
+      },
+      {
+       "label": "冠军归属",
+       "align": "left"
+      },
+      {
+       "label": "关键条件",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "MFGA 拿 14+ 分",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "MFGA 冠军",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "不需要看别人",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "MFGA 拿 10–13 分",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "MFGA 或 WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "WuHen 接近两站满分",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "MFGA 拿 9 分",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "MFGA、WuHen、Kagamine",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "Kagamine 需满分；同分看 tiebreak",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "MFGA 拿 ≤8 分",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "三人都有机会",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "WuHen/Kagamine 至少一站大分",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "MFGA 仍然握着主动权，但“领先 31 分”不等于安全：最后两站满分 44 分，只要 MFGA 在卡塔尔空一站，阿布扎比就会变成真正的决赛。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "eyebrow": "06 · 判断",
+   "title": "冠军仍看 MFGA，亚军和季军都还没写完",
+   "lead": "按当前暂定积分和剩余赛程，MFGA 仍是最大热门；WuHen 的亚军位置最危险，Kagamine 已经把差距追到 4 分。",
+   "blocks": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "总冠军",
+       "rows": [
+        {
+         "k": "MFGA",
+         "v": "158 分"
+        },
+        {
+         "k": "领先",
+         "v": "31 分"
+        },
+        {
+         "k": "锁定线",
+         "v": "再拿 14 分"
+        }
+       ],
+       "note": "两站拿 14 分即压过 WuHen 的理论最高；卡塔尔存在提前加冕可能。"
+      },
+      {
+       "eyebrow": "总亚军",
+       "rows": [
+        {
+         "k": "WuHen",
+         "v": "127 分"
+        },
+        {
+         "k": "领先 Kagamine",
+         "v": "4 分"
+        },
+        {
+         "k": "状态",
+         "v": "R12 0 分"
+        }
+       ],
+       "note": "R12 从 P3 掉到 P15；Kagamine 只差 4 分，亚军已经进入直接对话。"
+      },
+      {
+       "eyebrow": "总季军",
+       "rows": [
+        {
+         "k": "Kagamine RIN",
+         "v": "123 分"
+        },
+        {
+         "k": "领先 TK",
+         "v": "34 分"
+        },
+        {
+         "k": "领先 Map13ss",
+         "v": "42 分"
+        }
+       ],
+       "note": "Kagamine 近两站 40 分；TK 和 Map13ss 仍要等前面两人出问题。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "判断：冠军 <b>MFGA</b>、亚军 <b>WuHen</b>、季军 <b>Kagamine RIN</b> 仍是最可能的排序。但 R12 官方结算还没发布，所有分数都是临时口径；官方罚时或名次一变，亚军和季军的边界会先动。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "数据口径：R1–R11 官方《常规赛积分汇总11.24》；R12 巴西按 PnG 当前完赛顺序暂算。官方 R12 结算发布后重做。",
+     "tone": "dim"
+    }
+   ]
+  }
+ ]
+}
