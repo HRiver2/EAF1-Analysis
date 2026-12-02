@@ -599,12 +599,6 @@
      "detail": "阿塞拜疆·排位最快圈、马德里·排位最快圈、马德里·正赛最快圈"
     },
     {
-     "name": "糕白",
-     "value": 2,
-     "display": "2 条",
-     "detail": "比利时·排位最快圈、比利时·正赛最快圈"
-    },
-    {
      "name": "WuHen",
      "value": 2,
      "display": "2 条",
@@ -615,6 +609,12 @@
      "value": 2,
      "display": "2 条",
      "detail": "奥地利·排位最快圈、巴林·正赛最快圈"
+    },
+    {
+     "name": "tenbergen",
+     "value": 2,
+     "display": "2 条",
+     "detail": "匈牙利·排位最快圈、阿布扎比·正赛最快圈"
     }
    ],
    "note": ""
@@ -11504,12 +11504,12 @@
    {
     "track": "比利时",
     "type": "排位最快圈",
-    "time": "01:45.684",
-    "driver": "糕白",
-    "round": 13,
-    "season": 4,
+    "time": "01:44.989",
+    "driver": "Gougou",
+    "round": 11,
+    "season": 5,
     "race_type": "50%标准赛",
-    "fromThisSeason": true
+    "fromThisSeason": false
    },
    {
     "track": "比利时",
@@ -12011,7 +12011,7 @@
     "round": 13,
     "season": 4,
     "race_type": "50%标准赛",
-    "isRecord": true
+    "isRecord": false
    },
    {
     "track": "比利时",
