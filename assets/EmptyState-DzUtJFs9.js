@@ -1,0 +1,1 @@
+import{d as o,c as a,b as s,t as e,f as c,o as n,_ as i}from"./index-Bc4rwttC.js";const m={class:"empty"},r={key:0},d=o({__name:"EmptyState",props:{title:{},hint:{},icon:{}},setup(t){return(l,_)=>(n(),a("div",m,[s("b",null,e(t.icon||"—")+" "+e(t.title),1),t.hint?(n(),a("span",r,e(t.hint),1)):c("",!0)]))}}),f=i(d,[["__scopeId","data-v-da3a6cef"]]);export{f as E};
