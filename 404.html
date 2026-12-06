@@ -30,7 +30,7 @@
         function pick() {
           try {
             var q = new URLSearchParams(location.search).get('theme')
-            if (q === 'classic' || q === 'glass') return q
+            if (q === 'classic' || q === 'glass' || q === 'material') return q
             return localStorage.getItem('rinace-theme-v2') || 'glass'
           } catch (e) { return 'glass' }
         }
@@ -59,8 +59,8 @@
         }
       })()
     </script>
-    <script type="module" crossorigin src="/EAF1-Analysis/assets/index-DgxucinO.js"></script>
-    <link rel="stylesheet" crossorigin href="/EAF1-Analysis/assets/index-BDQVVuDT.css">
+    <script type="module" crossorigin src="/EAF1-Analysis/assets/index-CuCfvwJQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/EAF1-Analysis/assets/index-mEGoaCmG.css">
   </head>
   <body>
     <div id="app"></div>
