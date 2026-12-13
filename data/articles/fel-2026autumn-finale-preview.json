@@ -1,0 +1,2271 @@
+{
+ "slug": "fel-2026autumn-finale-preview",
+ "hero": {
+  "eyebrow": "FEL 2026 秋季赛 · Challenger League · 收官前瞻",
+  "title": "冠军已经属于 MFGA，阿布扎比只剩顺位与分站",
+  "lead": "官方 R12 结算后，MFGA 领先 33 分；把 R13 卡塔尔暂定分计入，领先扩大到 39 分。收官战满分 22，车手冠军的数学悬念已经结束。真正还没写完的是 P2、P4，以及阿布扎比的分站冠军。"
+ },
+ "meta": {
+  "type": "deep-dive",
+  "date": "2026-12-13",
+  "tag": "FEL · 收官前瞻",
+  "readMin": 14,
+  "source": "FEL 官方《常规赛积分汇总12.8》R1–R12 · R13 卡塔尔 PnG 暂定 · 22/18/15/12/10/8/6/4/2/1 分制"
+ },
+ "sections": [
+  {
+   "id": "state",
+   "eyebrow": "01 · 积分态势",
+   "title": "官方 R12 结算后，MFGA 的领先已经超过一站满分",
+   "lead": "官方 R12 结算：MFGA 160 分，WuHen 127 分，Kagamine RIN 123 分。把 R13 卡塔尔的暂定分计入，MFGA 来到 168 分，对 Kagamine 领先 39 分、对 WuHen 领先 41 分。阿布扎比满分只有 22，车手冠军的数学悬念已经结束。",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "排名",
+       "align": "right"
+      },
+      {
+       "label": "车手"
+      },
+      {
+       "label": "官方 R12",
+       "align": "right"
+      },
+      {
+       "label": "R13 暂定",
+       "align": "right"
+      },
+      {
+       "label": "推演总分",
+       "align": "right"
+      },
+      {
+       "label": "出场",
+       "align": "right"
+      },
+      {
+       "label": "近 4 站",
+       "align": "right"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "160",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "168",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "13",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "24",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "123",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "129",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "61",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "127",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "127",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "81",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+22",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "103",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "80",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "76",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+18",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "94",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "43",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "89",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "89",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "70",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "85",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "45",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "60",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "+10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "70",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "30",
+        "align": "right",
+        "cls": ""
+       }
+      ]
+     ],
+     "note": "官方 R12 结算 + R13 卡塔尔 PnG 暂定；出场数含 R13。"
+    },
+    {
+     "type": "callout",
+     "html": "MFGA 就算在阿布扎比 0 分，最终也是 168 分；Kagamine 夺冠最多 151 分，WuHen 最多 149 分。冠军不是“大概率”，是已经结束。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "R13 卡塔尔官方结算尚未发布，本文把 R13 当作“最近状态”和推演项，不改变官方 R12 的结算口径；官方 R13 发布后需要重算一次。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "active",
+   "eyebrow": "02 · 最近还在跑的人",
+   "title": "状态榜比总榜更早变天：Map13ss 近四站 80 分",
+   "lead": "把最近四站单独拉出来，积分榜第一的 MFGA 只排在中游：24 分。Map13ss 80 分、Kagamine 61 分、McQueen 45 分、defect 43 分，这四个人才是进入阿布扎比时状态最热的一档。",
+   "blocks": [
+    {
+     "type": "chart",
+     "kicker": "图 01",
+     "title": "近四站得分：Map13ss 80 分，Kagamine 61 分",
+     "config": {
+      "type": "bar",
+      "data": {
+       "labels": [
+        "Map13ss",
+        "Kagamine RIN",
+        "McQueen",
+        "defect",
+        "RIC",
+        "MFGA",
+        "Altolia",
+        "WuHen",
+        "TK-Seb5",
+        "Aughhhst1N"
+       ],
+       "datasets": [
+        {
+         "label": "R10–R13 得分",
+         "data": [
+          80,
+          61,
+          45,
+          43,
+          30,
+          24,
+          16,
+          15,
+          12,
+          10
+         ],
+         "backgroundColor": [
+          "rgba(190,210,230,.95)",
+          "rgba(255,169,94,.95)",
+          "rgba(255,214,102,.95)",
+          "rgba(177,140,255,.9)",
+          "rgba(130,220,255,.9)",
+          "rgba(63,224,208,.95)",
+          "rgba(120,150,185,.8)",
+          "rgba(255,124,192,.9)",
+          "rgba(160,178,198,.8)",
+          "rgba(120,150,185,.8)"
+         ],
+         "borderRadius": 3
+        }
+       ]
+      },
+      "options": {
+       "indexAxis": "y",
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "display": false
+        }
+       },
+       "scales": {
+        "x": {
+         "beginAtZero": true,
+         "max": 88,
+         "grid": {},
+         "ticks": {}
+        },
+        "y": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "R10 英国、R11 奥地利、R12 巴西为官方；R13 卡塔尔为 PnG 暂定。"
+    },
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "车手"
+      },
+      {
+       "label": "近 4 站",
+       "align": "right"
+      },
+      {
+       "label": "出场",
+       "align": "right"
+      },
+      {
+       "label": "场均",
+       "align": "right"
+      },
+      {
+       "label": "胜-台",
+       "align": "right"
+      },
+      {
+       "label": "平均完赛",
+       "align": "right"
+      },
+      {
+       "label": "最近四站名次",
+       "align": "left"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "24",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "13",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12.9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2-6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P4 · P12 · P8 · P6",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "61",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1-6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P3 · P2 · P1 · P7",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "15",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11.5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2-6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5.8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P15 · P3 · P15 · —",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "80",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2-5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2.5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P2 · P1 · P2 · P1",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "43",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1-3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P6 · P9 · P3 · P2",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0-2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P17 · — · P4 · P16",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "45",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12.1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2-4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P1 · P15 · P6 · P3",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "30",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1-2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3.6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P5 · P5 · — · P5",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TS",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0-1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9.8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P13 · P20 · P7 · P14",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Altolia",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "16",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0-0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "— · P8 · P5 · —",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Aughhhst1N",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "10",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5.4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0-1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P8 · P7 · — · P11",
+        "align": "left",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "LeBron James",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0-1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "8.4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "P18 · P17 · P9 · —",
+        "align": "left",
+        "cls": ""
+       }
+      ]
+     ],
+     "note": "场均 = 推演总分 / 出场；平均完赛只统计完赛轮次；最近四站为 R10–R13。"
+    },
+    {
+     "type": "callout",
+     "html": "Map13ss 在这四站里拿了两场胜利（R11 奥地利、R13 卡塔尔）和一次 P2（R12 巴西）；Kagamine 是 R12 冠军 + R11 P2 + R13 P7。WuHen 近四站只有 15 分，R10、R12 都是 P15——这是 P2 争夺里最大的反向变量。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "eyebrow": "03 · 过去的表现",
+   "title": "两种强：MFGA 靠不失误，Map13ss 靠峰值",
+   "lead": "整季看，MFGA 是 2 胜、6 台、平均完赛 4.2、0 次退赛；Map13ss 只跑了 7 场，却拿到 2 胜、5 台、平均完赛 2.5。一个把每一站都变成 10 分以上，一个把能跑的站变成领奖台。",
+   "blocks": [
+    {
+     "type": "chart",
+     "kicker": "图 02",
+     "title": "赛季积分轨迹：MFGA 的线最平，Map13ss 的线最陡",
+     "config": {
+      "type": "line",
+      "data": {
+       "labels": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+       ],
+       "datasets": [
+        {
+         "label": "MFGA",
+         "data": [
+          15,
+          25,
+          37,
+          59,
+          77,
+          92,
+          114,
+          126,
+          144,
+          156,
+          156,
+          160,
+          168
+         ],
+         "borderColor": "rgba(63,224,208,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "Kagamine RIN",
+         "data": [
+          1,
+          1,
+          16,
+          31,
+          31,
+          41,
+          56,
+          58,
+          68,
+          83,
+          101,
+          123,
+          129
+         ],
+         "borderColor": "rgba(255,169,94,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "WuHen",
+         "data": [
+          18,
+          36,
+          58,
+          66,
+          88,
+          106,
+          110,
+          110,
+          112,
+          112,
+          127,
+          127,
+          127
+         ],
+         "borderColor": "rgba(255,124,192,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "Map13ss",
+         "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          23,
+          41,
+          63,
+          81,
+          103
+         ],
+         "borderColor": "rgba(190,210,230,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "defect",
+         "data": [
+          12,
+          13,
+          13,
+          13,
+          13,
+          35,
+          45,
+          51,
+          51,
+          59,
+          61,
+          76,
+          94
+         ],
+         "borderColor": "rgba(177,140,255,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        }
+       ]
+      },
+      "options": {
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "boxWidth": 10
+         }
+        }
+       },
+       "scales": {
+        "x": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        },
+        "y": {
+         "beginAtZero": true,
+         "grid": {},
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "累计积分含 R13 暂定；Map13ss 从 R7 起才有出场记录，之前按 0 累计。"
+    },
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "车手"
+      },
+      {
+       "label": "胜",
+       "align": "right"
+      },
+      {
+       "label": "台",
+       "align": "right"
+      },
+      {
+       "label": "杆",
+       "align": "right"
+      },
+      {
+       "label": "最快圈",
+       "align": "right"
+      },
+      {
+       "label": "DNF",
+       "align": "right"
+      },
+      {
+       "label": "平均完赛",
+       "align": "right"
+      },
+      {
+       "label": "场均积分",
+       "align": "right"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12.9",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11.7",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5.8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "11.5",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2.5",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.7",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "5.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.8",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "7.4",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.7",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "12.1",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "3.6",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "14.0",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TS",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "2",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "9.8",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "4.5",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Altolia",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "0",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "1",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.4",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "6.5",
+        "align": "right",
+        "cls": ""
+       }
+      ]
+     ],
+     "note": "胜/台/杆/最快圈/平均完赛来自 PnG 归档；场均积分 = 推演总分 / 出场。"
+    },
+    {
+     "type": "callout",
+     "html": "MFGA 的 2 胜来自 R4 迈阿密和 R7 比利时，之后 R8–R10 连续 P4/P2/P4，R11 奥地利 P12、R12 巴西 P8、R13 卡塔尔 P6——不亮眼，但一直在拿分。Map13ss 的曲线更陡：R11 奥地利 P1、R12 巴西 P2、R13 卡塔尔 P1，最近三站 62 分，是全场最锋利的短期状态。",
+     "tone": "info"
+    }
+   ]
+  },
+  {
+   "id": "favorites",
+   "eyebrow": "04 · 阿布扎比",
+   "title": "赛季冠军已定，分站冠军分三档",
+   "lead": "阿布扎比是 5.28 公里的 Stop-and-go 赛道：低速弯出弯牵引、两段长直道、轮胎升温窗口短。它更奖励“单圈干净 + 出弯稳定”的车手，而不是单纯的长距离保胎。按这个标准，把热门分成三档。",
+   "blocks": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "第一档 · 分站热门",
+       "rows": [
+        {
+         "k": "Map13ss",
+         "v": "近 3 站 2 胜"
+        },
+        {
+         "k": "MFGA",
+         "v": "整季 0 DNF"
+        },
+        {
+         "k": "McQueen",
+         "v": "3 杆 3 最快圈"
+        }
+       ],
+       "note": "Map13ss 的峰值最高；MFGA 的底线最高；McQueen 的单圈最锋利。"
+      },
+      {
+       "eyebrow": "第二档 · 能赢，但要条件",
+       "rows": [
+        {
+         "k": "Kagamine RIN",
+         "v": "近 4 站 61 分"
+        },
+        {
+         "k": "defect",
+         "v": "R13 P2 + 3 最快圈"
+        },
+        {
+         "k": "RIC",
+         "v": "5 场 1 胜 2 杆"
+        }
+       ],
+       "note": "Kagamine 需要把排位跑进前三；defect 需要轮胎窗口；RIC 样本太少但效率最高。"
+      },
+      {
+       "eyebrow": "第三档 · 搅局",
+       "rows": [
+        {
+         "k": "WuHen",
+         "v": "2 胜但近 4 站 15 分"
+        },
+        {
+         "k": "TK-Seb5",
+         "v": "稳定拿分，0 胜"
+        }
+       ],
+       "note": "WuHen 的赛季前半段是冠军级，最近两场 P15 把状态打回问号；TK 靠稳定守 P6。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "如果只按最近四站，<b>Map13ss</b> 是第一热门；如果按整季稳定性，<b>MFGA</b>；如果只看单圈，<b>McQueen</b>。三种答案不冲突——它们对应三种不同的比赛剧本：Map13ss 需要混乱或安全车，MFGA 需要正常的长距离，McQueen 需要干净的发车和领跑。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "赛道特性为通用设定描述；FEL 使用 F1 26 车辆，本站没有额外遥测可做逐弯拟合，所以热门判断以最近四站结果和赛季统计为主。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "scenarios",
+   "eyebrow": "05 · 积分走向",
+   "title": "P2 只差 2 分，P4 只差 9 分：一个名次就够翻",
+   "lead": "冠军已经不在讨论范围；阿布扎比真正要算的是 P2 和 P4。Kagamine 领先 WuHen 2 分，Map13ss 领先 defect 9 分——前者只要排在对面前面就能守住，后者需要 P3 或更好的成绩才能锁死。",
+   "blocks": [
+    {
+     "type": "chart",
+     "kicker": "图 03",
+     "title": "阿布扎比名次如何改写最终积分",
+     "config": {
+      "type": "line",
+      "data": {
+       "labels": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P8",
+        "P10",
+        "DNF"
+       ],
+       "datasets": [
+        {
+         "label": "MFGA",
+         "data": [
+          190,
+          186,
+          183,
+          180,
+          178,
+          176,
+          172,
+          169,
+          168
+         ],
+         "borderColor": "rgba(63,224,208,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "Kagamine RIN",
+         "data": [
+          151,
+          147,
+          144,
+          141,
+          139,
+          137,
+          133,
+          130,
+          129
+         ],
+         "borderColor": "rgba(255,169,94,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "WuHen",
+         "data": [
+          149,
+          145,
+          142,
+          139,
+          137,
+          135,
+          131,
+          128,
+          127
+         ],
+         "borderColor": "rgba(255,124,192,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "Map13ss",
+         "data": [
+          125,
+          121,
+          118,
+          115,
+          113,
+          111,
+          107,
+          104,
+          103
+         ],
+         "borderColor": "rgba(190,210,230,.95)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        },
+        {
+         "label": "defect",
+         "data": [
+          116,
+          112,
+          109,
+          106,
+          104,
+          102,
+          98,
+          95,
+          94
+         ],
+         "borderColor": "rgba(177,140,255,.9)",
+         "backgroundColor": "transparent",
+         "tension": 0.25,
+         "pointRadius": 2,
+         "borderWidth": 2
+        }
+       ]
+      },
+      "options": {
+       "responsive": true,
+       "maintainAspectRatio": false,
+       "plugins": {
+        "legend": {
+         "labels": {
+          "boxWidth": 10
+         }
+        }
+       },
+       "scales": {
+        "x": {
+         "grid": {
+          "display": false
+         },
+         "ticks": {}
+        },
+        "y": {
+         "suggestedMin": 60,
+         "suggestedMax": 200,
+         "grid": {},
+         "ticks": {}
+        }
+       }
+      }
+     },
+     "height": 340,
+     "note": "只画前五名车手；P4/P6/P7/P9/P10 的完整数值见上表。"
+    },
+    {
+     "type": "table",
+     "cols": [
+      {
+       "label": "车手"
+      },
+      {
+       "label": "当前",
+       "align": "right"
+      },
+      {
+       "label": "P1",
+       "align": "right"
+      },
+      {
+       "label": "P2",
+       "align": "right"
+      },
+      {
+       "label": "P3",
+       "align": "right"
+      },
+      {
+       "label": "P5",
+       "align": "right"
+      },
+      {
+       "label": "P8",
+       "align": "right"
+      },
+      {
+       "label": "DNF",
+       "align": "right"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "html": "MFGA",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "168",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "190",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "186",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "183",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "178",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "172",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "168",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Kagamine RIN",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "129",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "151",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "147",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "144",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "139",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "133",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "129",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "WuHen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "127",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "149",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "145",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "142",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "137",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "131",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "127",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "Map13ss",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "103",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "125",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "121",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "118",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "113",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "107",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "103",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "defect",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "94",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "116",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "112",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "109",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "104",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "98",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "94",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "TK-Seb5",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "89",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "111",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "107",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "104",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "99",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "93",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "89",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "McQueen",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "85",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "107",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "103",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "100",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "95",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "89",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "85",
+        "align": "right",
+        "cls": ""
+       }
+      ],
+      [
+       {
+        "html": "RIC",
+        "align": "left",
+        "cls": ""
+       },
+       {
+        "html": "70",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "92",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "88",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "85",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "80",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "74",
+        "align": "right",
+        "cls": ""
+       },
+       {
+        "html": "70",
+        "align": "right",
+        "cls": ""
+       }
+      ]
+     ],
+     "note": "表内为阿布扎比对应完赛名次下的最终总分；FEL 22-18-15-12-10-8-6-4-2-1，DNF 0。"
+    },
+    {
+     "type": "callout",
+     "html": "<b>P2：</b>Kagamine 129、WuHen 127。Kagamine 只要排在 WuHen 前面，就守住 P2；如果落后一个位次，2 分优势会被 3–4 分的名次差直接抹平（P2 对 P1 差 4 分，P3 对 P2 差 3 分）。唯一例外是 P5 对 P4：两边同分，看官方 tiebreak。",
+     "tone": "info"
+    },
+    {
+     "type": "callout",
+     "html": "<b>P4：</b>Map13ss 103、defect 94、TK 89。Map13ss 拿 P3（118）就压过 defect 的理论最高 116；如果只拿 P4（115），defect 夺冠（116）就能反超 1 分。TK 要进 P4，需要自己夺冠且 Map13ss 不超过 P8、defect 不超过 P3。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "以上不含最快圈/杆位额外分（FEL 计分表没有这两项）；同分时按官方 tiebreak，本文不替官方做判断。",
+     "tone": "dim"
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "eyebrow": "06 · 判断",
+   "title": "MFGA 冠军，Kagamine P2，Map13ss P4；分站看三人",
+   "lead": "把官方 R12 和 R13 暂定放在一起，最终排序最可能是：MFGA、Kagamine、WuHen、Map13ss、defect。阿布扎比的分站冠军，第一档是 Map13ss、MFGA、McQueen。",
+   "blocks": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "eyebrow": "车手冠军",
+       "rows": [
+        {
+         "k": "MFGA",
+         "v": "168 分"
+        },
+        {
+         "k": "领先 Kagamine",
+         "v": "39 分"
+        },
+        {
+         "k": "状态",
+         "v": "0 DNF"
+        }
+       ],
+       "note": "数学上已锁定；阿布扎比不影响冠军归属。"
+      },
+      {
+       "eyebrow": "P2",
+       "rows": [
+        {
+         "k": "Kagamine RIN",
+         "v": "129 分"
+        },
+        {
+         "k": "领先 WuHen",
+         "v": "2 分"
+        },
+        {
+         "k": "近 4 站",
+         "v": "61 分"
+        }
+       ],
+       "note": "只要排在 WuHen 前面就守住；落后一个位次就会被翻。"
+      },
+      {
+       "eyebrow": "P4",
+       "rows": [
+        {
+         "k": "Map13ss",
+         "v": "103 分"
+        },
+        {
+         "k": "领先 defect",
+         "v": "9 分"
+        },
+        {
+         "k": "近 4 站",
+         "v": "80 分"
+        }
+       ],
+       "note": "拿 P3 锁死；拿 P4 时 defect 夺冠即可反超。"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "html": "判断：<b>MFGA</b> 拿下 2026 秋季赛挑战者组车手冠军；<b>Kagamine RIN</b> 守住 P2，<b>WuHen</b> P3，<b>Map13ss</b> P4，<b>defect</b> P5。阿布扎比分站冠军更看好 <b>Map13ss</b>，但 MFGA 的长距离和 McQueen 的单圈都在射程内。",
+     "tone": "info"
+    },
+    {
+     "type": "note",
+     "html": "数据口径：官方《常规赛积分汇总12.8》覆盖 R1–R12；R13 卡塔尔按 PnG 当前顺序暂算。官方 R13 结算发布后，P2/P4 的边界需要重算。",
+     "tone": "dim"
+    }
+   ]
+  }
+ ]
+}
